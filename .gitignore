@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-server
+dist-worker
+.wrangler
+playwright-report
+test-results
+.DS_Store
+.env
+.env.local
+*.log
